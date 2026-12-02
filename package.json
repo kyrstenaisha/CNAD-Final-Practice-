@@ -3,6 +3,23 @@
   "version": "1.0.0",
   "private": true,
   "main": "app.js",
-  "scripts": { "start": "node app.js" },
-  "dependencies": { "express": "^4.21.2" }
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3"
+  },
+  "description": "A Node.js and Express application for independent lab revision. Use the accompanying question paper for the tasks. Install the project dependencies before running the application. Do not commit local secrets or dependencies.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kyrstenaisha/CNAD-Final-Practice-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kyrstenaisha/CNAD-Final-Practice-/issues"
+  },
+  "homepage": "https://github.com/kyrstenaisha/CNAD-Final-Practice-#readme"
 }
